@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "publishedAt": "2026-10-28",
+  "revision": 3,
+  "publishedAt": "2026-11-30",
   "review": {
     "status": "approved",
     "reviewedBy": "Codex · automated source review for Judge Dean LLC",
-    "reviewedAt": "2026-10-28",
-    "method": "Read the current township notice and the October 21 accepted scheduling correspondence on October 28. Preserved published timeline events and appended the hearing-scope clarification. Unchanged records retain their earlier source-check dates. Selected coverage, not a complete inventory."
+    "reviewedAt": "2026-11-30",
+    "method": "Read the November 25 township notice on November 30 and checked the December continuation against the October hearing record. Prior timeline entries retain their published evidence."
   },
   "jurisdictions": [
     {
@@ -14,12 +14,12 @@
       "name": "Smithfield Township, Monroe County",
       "state": "PA",
       "coverage": "selected",
-      "checkedAt": "2026-10-28",
+      "checkedAt": "2026-11-30",
       "source": {
-        "label": "Smithfield Township · updated notice and scheduling correspondence",
+        "label": "Smithfield Township · November 25 hearing notice and updated plans",
         "url": "https://smithfieldtownship.com/odp/gatewaydc/",
-        "lastCheckedAt": "2026-10-28",
-        "publishedAt": "2026-10-21"
+        "publishedAt": "2026-11-25",
+        "lastCheckedAt": "2026-11-30"
       }
     },
     {
@@ -43,14 +43,14 @@
       "jurisdictionId": "smithfield-pa",
       "applicant": "DEPG Mosier Associates LP & DEPG of Shawnee II LP",
       "stage": "under_review",
-      "stageAsOf": "2026-10-07",
-      "stageNote": "Conditional-use application under review. Land development and engineering review would be separate later steps.",
+      "stageAsOf": "2026-11-25",
+      "stageNote": "The Board of Supervisors is reviewing the conditional-use application. Land development requires a separate review.",
       "summary": "The township describes one proposed two-story, 250,000-square-foot data center behind St. Luke’s and Wawa. This is the current application; earlier sketch concepts differ.",
       "source": {
-        "label": "Smithfield Township · updated notice and scheduling correspondence",
+        "label": "Smithfield Township · November 25 hearing notice and updated plans",
         "url": "https://smithfieldtownship.com/odp/gatewaydc/",
-        "lastCheckedAt": "2026-10-28",
-        "publishedAt": "2026-10-21"
+        "publishedAt": "2026-11-25",
+        "lastCheckedAt": "2026-11-30"
       },
       "location": {
         "lat": 41.022567,
@@ -112,6 +112,30 @@
             "lastCheckedAt": "2026-10-28",
             "publishedAt": "2026-10-21"
           }
+        },
+        {
+          "id": "oct28-party-status-hearing-held",
+          "date": "2026-10-28",
+          "title": "Board heard requests for party status",
+          "detail": "The township confirms that the October hearing took place. It concerned who could participate as a party in the conditional-use proceeding.",
+          "source": {
+            "label": "Smithfield Township · November 25 hearing notice and updated plans",
+            "url": "https://smithfieldtownship.com/odp/gatewaydc/",
+            "publishedAt": "2026-11-25",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "id": "nov25-plans-hearing-notice",
+          "date": "2026-11-25",
+          "title": "Revised plans filed and December hearing announced",
+          "detail": "The township posted updated application materials and announced that its Board of Supervisors will continue the conditional-use hearing on December 9.",
+          "source": {
+            "label": "Smithfield Township · November 25 hearing notice and updated plans",
+            "url": "https://smithfieldtownship.com/odp/gatewaydc/",
+            "publishedAt": "2026-11-25",
+            "lastCheckedAt": "2026-11-30"
+          }
         }
       ],
       "hearings": [
@@ -145,6 +169,22 @@
             "url": "https://smithfieldtownship.com/odp/gatewaydc/",
             "lastCheckedAt": "2026-10-28",
             "publishedAt": "2026-10-21"
+          }
+        },
+        {
+          "id": "conditional-use-dec09",
+          "title": "Continued conditional-use hearing",
+          "kind": "hearing",
+          "status": "scheduled",
+          "startsAt": "2026-12-09T23:00:00Z",
+          "timeZone": "America/New_York",
+          "location": "J.T. Lambert Intermediate School, 2000 Milford Road, East Stroudsburg, PA 18301",
+          "note": "The public may attend. The Board plans to finish deciding who may participate as a party, then hear the applicant’s presentation. The township asks people emailing party-status forms to send them by the end of December 8. Forms may also be brought to the December 9 hearing.",
+          "source": {
+            "label": "Smithfield Township · November 25 hearing notice and updated plans",
+            "url": "https://smithfieldtownship.com/odp/gatewaydc/",
+            "publishedAt": "2026-11-25",
+            "lastCheckedAt": "2026-11-30"
           }
         }
       ]
