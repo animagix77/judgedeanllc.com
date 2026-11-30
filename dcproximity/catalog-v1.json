@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
-  "publishedAt": "2026-10-28T15:46:44.225414Z",
+  "revision": 7,
+  "publishedAt": "2026-11-30T18:41:04.503016+00:00",
   "review": {
     "status": "approved",
     "reviewedBy": "Codex · automated source review for Judge Dean LLC",
-    "reviewedAt": "2026-10-28",
-    "method": "Targeted publication review of San Antonio city tax, CPS October cost projection, SAWS current and approved future rates, and Mesa development-water policy. Read primary-source bodies. Published change history, unrelated facts, location precision and evidence dates preserved; not a full catalog re-verification."
+    "reviewedAt": "2026-11-30",
+    "method": "Read the New Albany rows and table headings in both operators’ 2026 reports. Added 2025 annual withdrawal and consumption, Google discharge and Meta electricity use. Other records retain their prior verification dates."
   },
   "dataCenters": [
     {
@@ -997,6 +997,28 @@
           }
         },
         {
+          "label": "WATER · Annual consumption",
+          "value": "10 million gallons consumed in 2025",
+          "scope": "Meta operator-reported total for its New Albany, Ohio location during 2025.",
+          "source": {
+            "label": "Meta 2026 Sustainability Report, p. 76",
+            "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=76",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "label": "WATER · Annual withdrawal",
+          "value": "13 million gallons withdrawn in 2025",
+          "scope": "Meta operator-reported total for its New Albany, Ohio location during 2025.",
+          "source": {
+            "label": "Meta 2026 Sustainability Report, p. 75",
+            "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=75",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
           "label": "WATER · Utility system",
           "value": "Water and sewer are provided by the City of Columbus under contract",
           "scope": "New Albany businesses; citywide utility arrangement, not Meta-specific consumption",
@@ -1403,6 +1425,39 @@
             "url": "https://datacenters.newalbanyohio.org/our-community/",
             "publishedAt": null,
             "lastCheckedAt": "2026-09-16"
+          }
+        },
+        {
+          "label": "WATER · Annual consumption",
+          "value": "835.7 million gallons consumed in 2025",
+          "scope": "Google operator-reported total for its New Albany, Ohio location during 2025.",
+          "source": {
+            "label": "Google 2026 Environmental Report, p. 97",
+            "url": "https://sustainability.google/files/google-2026-environmental-report.pdf#page=97",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "label": "WATER · Annual withdrawal",
+          "value": "1,008.1 million gallons withdrawn in 2025",
+          "scope": "Google operator-reported total for its New Albany, Ohio location during 2025.",
+          "source": {
+            "label": "Google 2026 Environmental Report, p. 97",
+            "url": "https://sustainability.google/files/google-2026-environmental-report.pdf#page=97",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "label": "WATER · Annual discharge",
+          "value": "172.4 million gallons discharged in 2025",
+          "scope": "Google operator-reported total for its New Albany, Ohio location during 2025.",
+          "source": {
+            "label": "Google 2026 Environmental Report, p. 97",
+            "url": "https://sustainability.google/files/google-2026-environmental-report.pdf#page=97",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
           }
         },
         {
@@ -1832,8 +1887,20 @@
           },
           "period": "Current city utility arrangement; checked 2026-09-05",
           "scope": "New Albany businesses receive water and sewer from Columbus under contract; no Meta-specific daily-use figure is stated"
+        },
+        "annualElectricityKwh": {
+          "status": "reported",
+          "period": "2025",
+          "scope": "Meta New Albany, Ohio facility. Meta reports 626,717 MWh for the year (1 MWh = 1,000 kWh).",
+          "source": {
+            "label": "Meta 2026 Sustainability Report, p. 74",
+            "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=74",
+            "publishedAt": "2026",
+            "lastCheckedAt": "2026-11-30"
+          }
         }
-      }
+      },
+      "annualElectricityKwh": 626717000
     },
     "19": {
       "waterSource": "Municipal",
@@ -2529,6 +2596,34 @@
         "url": "https://www.saws.org/saws-holds-steady-bond-ratings-as-new-rate-is-passed-at-council/",
         "publishedAt": "2026-10-09",
         "lastCheckedAt": "2026-10-28"
+      }
+    },
+    {
+      "id": "new-albany-2025-resource-report-meta",
+      "dcId": 16,
+      "publishedAt": "2026-11-30",
+      "kind": "update",
+      "title": "Meta reports 2025 New Albany resource use",
+      "description": "Meta reports consuming 10 million gallons of water in 2025 and withdrawing 13 million gallons at New Albany. Its electricity table reports 626,717 MWh for the same location and year.",
+      "source": {
+        "label": "Meta 2026 Sustainability Report, p. 76",
+        "url": "https://sustainability.atmeta.com/wp-content/uploads/2026/08/Meta-2026-Sustainability-Report.pdf#page=76",
+        "publishedAt": "2026",
+        "lastCheckedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "new-albany-2025-resource-report-google",
+      "dcId": 19,
+      "publishedAt": "2026-11-30",
+      "kind": "update",
+      "title": "Google reports 2025 New Albany resource use",
+      "description": "Google reports 835.7 million gallons consumed, 1,008.1 million gallons withdrawn and 172.4 million gallons discharged at its New Albany location during 2025.",
+      "source": {
+        "label": "Google 2026 Environmental Report, p. 97",
+        "url": "https://sustainability.google/files/google-2026-environmental-report.pdf#page=97",
+        "publishedAt": "2026",
+        "lastCheckedAt": "2026-11-30"
       }
     }
   ],
