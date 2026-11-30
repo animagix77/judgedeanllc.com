@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "revision": 3,
+  "revision": 4,
   "publishedAt": "2026-11-30",
   "review": {
     "status": "approved",
     "reviewedBy": "Codex · automated source review for Judge Dean LLC",
     "reviewedAt": "2026-11-30",
-    "method": "Read the November 25 township notice on November 30 and checked the December continuation against the October hearing record. Prior timeline entries retain their published evidence."
+    "method": "Compared two Loudoun County parent-plan records with the Town of Leesburg rezoning docket and the county legislative docket. Locations use Census place reference points. Earlier markets retain their reviewed source dates."
   },
   "jurisdictions": [
     {
@@ -33,6 +33,30 @@
         "url": "https://newalbanyohio.org/wp-content/uploads/2026/04/Approved-Minutes-and-Appendix-26-0406-PC-Meeting.pdf",
         "lastCheckedAt": "2026-10-20",
         "publishedAt": "2026-04"
+      }
+    },
+    {
+      "id": "leesburg-va",
+      "name": "Leesburg",
+      "state": "VA",
+      "coverage": "selected",
+      "checkedAt": "2026-11-30",
+      "source": {
+        "label": "Town of Leesburg · rezoning docket TLREZN2024-0003",
+        "url": "https://lee.csqrcloud.com/community-etrakit/Search/project.aspx?activityNo=TLREZN2024-0003",
+        "lastCheckedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "sterling-loudoun-va",
+      "name": "Sterling election district, Loudoun County",
+      "state": "VA",
+      "coverage": "selected",
+      "checkedAt": "2026-11-30",
+      "source": {
+        "label": "Loudoun County · legislative docket LEGI-2025-0034",
+        "url": "https://logis.loudoun.gov/gis/rest/services/Projects/LOLA_DATA/MapServer/0/query?where=PlanNumber%3D%27LEGI-2025-0034%27&outFields=PlanNumber%2CPlanName%2CPlanStatus%2CPlanApplicationDate%2CPlanDescription&returnGeometry=false&f=pjson",
+        "lastCheckedAt": "2026-11-30"
       }
     }
   ],
@@ -238,6 +262,134 @@
             "url": "https://newalbanyohio.org/wp-content/uploads/2026/04/Approved-Minutes-and-Appendix-26-0406-PC-Meeting.pdf",
             "lastCheckedAt": "2026-10-20",
             "publishedAt": "2026-04"
+          }
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "id": "leesburg-gateway",
+      "name": "Leesburg Gateway",
+      "jurisdictionId": "leesburg-va",
+      "applicant": "Leesburg Gateway LLC",
+      "stage": "under_review",
+      "stageAsOf": "2026-09-01",
+      "stageNote": "Loudoun County listed the parent plan as in review on September 1, 2026. The town rezoning docket records an accepted application.",
+      "summary": "In Leesburg, the applicant requested rezoning and special exceptions for a data center and flex industrial or business park use. The town tracks the rezoning as TLREZN2024-0003.",
+      "source": {
+        "label": "Town of Leesburg · rezoning docket TLREZN2024-0003",
+        "url": "https://lee.csqrcloud.com/community-etrakit/Search/project.aspx?activityNo=TLREZN2024-0003",
+        "lastCheckedAt": "2026-11-30"
+      },
+      "location": {
+        "lat": 39.106396,
+        "lng": -77.559195,
+        "precision": "jurisdiction",
+        "label": "Leesburg town reference point · project site not mapped",
+        "source": {
+          "label": "U.S. Census Bureau · Virginia place reference points",
+          "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_51.txt",
+          "lastCheckedAt": "2026-11-30",
+          "publishedAt": "2025"
+        }
+      },
+      "timeline": [
+        {
+          "id": "land-use-request-signed",
+          "date": "2024-08-01",
+          "title": "Applicant signed the land-use request",
+          "detail": "The application form names Leesburg Gateway LLC and requests special exceptions for data center and flex industrial or business park uses.",
+          "source": {
+            "label": "Town of Leesburg · signed project application",
+            "url": "https://lee.csqrcloud.com/community-etrakit/viewAttachment.aspx?ActivityNo=TLSPEX2024-0011&Group=PROJECT&key=EPR%3A2408060328019",
+            "lastCheckedAt": "2026-11-30",
+            "publishedAt": "2024-08-01"
+          }
+        },
+        {
+          "id": "rezoning-filed",
+          "date": "2024-08-02",
+          "title": "Rezoning application filed",
+          "detail": "Town records list August 2 as the application date for TLREZN2024-0003.",
+          "source": {
+            "label": "Town of Leesburg · rezoning docket TLREZN2024-0003",
+            "url": "https://lee.csqrcloud.com/community-etrakit/Search/project.aspx?activityNo=TLREZN2024-0003",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "id": "september-parent-plan-status",
+          "date": "2026-09-01",
+          "title": "County listed the plan in review",
+          "detail": "The county’s September inventory identifies Leesburg Gateway by the same rezoning case number and lists the parent plan in review.",
+          "source": {
+            "label": "Loudoun County · Leesburg Gateway parent plan, September snapshot",
+            "url": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/Parent_Plan_NEW_ExportFeatures_v2/FeatureServer/0/query?where=PARENT_PLAN_NUMBER%3D%27TLREZN2024-0003%27&outFields=PARENT_PLAN_NUMBER%2CPARENT_PROJECT_NAME%2CELECTION_DISTRICT%2CParent_Plan_Status%2CLegislative_or_By_Right%2CData_Center_Category&returnGeometry=false&f=pjson",
+            "lastCheckedAt": "2026-11-30"
+          }
+        }
+      ],
+      "hearings": []
+    },
+    {
+      "id": "loudoun-business-park",
+      "name": "Loudoun Business Park",
+      "jurisdictionId": "sterling-loudoun-va",
+      "applicant": "Unconfirmed in the reviewed county records",
+      "stage": "under_review",
+      "stageAsOf": "2026-11-30",
+      "stageNote": "The county legislative docket showed In Review when checked November 30, 2026.",
+      "summary": "In the Sterling election district, the applicant seeks county permission for data center use in the Industrial Park zoning district. The legislative case number is LEGI-2025-0034.",
+      "source": {
+        "label": "Loudoun County · legislative docket LEGI-2025-0034",
+        "url": "https://logis.loudoun.gov/gis/rest/services/Projects/LOLA_DATA/MapServer/0/query?where=PlanNumber%3D%27LEGI-2025-0034%27&outFields=PlanNumber%2CPlanName%2CPlanStatus%2CPlanApplicationDate%2CPlanDescription&returnGeometry=false&f=pjson",
+        "lastCheckedAt": "2026-11-30"
+      },
+      "location": {
+        "lat": 39.004733,
+        "lng": -77.405368,
+        "precision": "jurisdiction",
+        "label": "Sterling community reference point · census-designated place, not an election district boundary or project site",
+        "source": {
+          "label": "U.S. Census Bureau · Virginia place reference points",
+          "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2025_Gazetteer/2025_gaz_place_51.txt",
+          "lastCheckedAt": "2026-11-30",
+          "publishedAt": "2025"
+        }
+      },
+      "timeline": [
+        {
+          "id": "county-application-filed",
+          "date": "2025-09-10",
+          "title": "Legislative application filed",
+          "detail": "The county records September 10 as the filing date for LEGI-2025-0034. The linked special exception seeks permission for data center use.",
+          "source": {
+            "label": "Loudoun County · legislative docket LEGI-2025-0034",
+            "url": "https://logis.loudoun.gov/gis/rest/services/Projects/LOLA_DATA/MapServer/0/query?where=PlanNumber%3D%27LEGI-2025-0034%27&outFields=PlanNumber%2CPlanName%2CPlanStatus%2CPlanApplicationDate%2CPlanDescription&returnGeometry=false&f=pjson",
+            "lastCheckedAt": "2026-11-30"
+          }
+        },
+        {
+          "id": "board-extended-review",
+          "date": "2025-10-21",
+          "title": "Board extended the review period",
+          "detail": "The Board approved additional time for Planning Commission action on the Loudoun Business Park application.",
+          "source": {
+            "label": "Loudoun County Board of Supervisors · October 21 action report",
+            "url": "https://loudoun.granicus.com/MetaViewer.php?clip_id=8042&meta_id=270620&view_id=90",
+            "lastCheckedAt": "2026-11-30",
+            "publishedAt": "2025-10-23"
+          }
+        },
+        {
+          "id": "september-parent-plan-status",
+          "date": "2026-09-01",
+          "title": "County listed the plan in review",
+          "detail": "The county’s September inventory lists Loudoun Business Park in the Sterling election district and identifies the parent plan as in review.",
+          "source": {
+            "label": "Loudoun County · Loudoun Business Park parent plan, September snapshot",
+            "url": "https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/Parent_Plan_NEW_ExportFeatures_v2/FeatureServer/0/query?where=PARENT_PLAN_NUMBER%3D%27LEGI-2025-0034%27&outFields=PARENT_PLAN_NUMBER%2CPARENT_PROJECT_NAME%2CELECTION_DISTRICT%2CParent_Plan_Status%2CLegislative_or_By_Right%2CData_Center_Category&returnGeometry=false&f=pjson",
+            "lastCheckedAt": "2026-11-30"
           }
         }
       ],
