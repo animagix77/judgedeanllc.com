@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="941" height="1672" viewBox="0 0 941 1672">
+  <defs>
+    <filter id="foam" x="-30%" y="-35%" width="160%" height="170%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <g fill="white">
+    <path d="M148 1304L161 1179L181 1160L276 1141L278 1128L296 1124L357 1078L399 1068L509 1065L516 1039L632 1028L725 1035Q753 1036 752 1071L784 1124L811 1210L762 1289L616 1330L484 1402L208 1378Z"/>
+    <path fill="none" stroke="white" stroke-width="6" d="M901 834Q870 846 858 878Q841 908 828 945L813 985L799 1025L786 1065L775 1110"/>
+    <path d="M763 1103L800 1091L800 1119L765 1125Z"/>
+    <path filter="url(#foam)" d="M28 1290L156 1216L387 1144L664 1096L798 1172L1002 1092V1290L774 1360L526 1420L303 1402L86 1427Z"/>
+  </g>
+</svg>

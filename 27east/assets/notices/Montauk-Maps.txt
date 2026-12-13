@@ -1,0 +1,56 @@
+27 East | Montauk map and environment credits
+Judge Dean LLC
+
+This is an interpretation for a game, not a navigation, camping, fishing or
+vehicle access map. No affiliation with or endorsement by the places, agencies
+or data providers depicted is implied. Campsite use and visitors are fictional.
+Buildings are exterior approximations. Site numbers are historical where shown.
+
+Map data (c) OpenStreetMap contributors. Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Suffolk County, New York: Tax Parcel, Road Centerline, Park Polygon, water
+and rail layers. Selected and reprojected; simplified, classified or adapted
+for the terrain, property boundaries, routes and regional chart.
+https://creativecommons.org/licenses/by/3.0/
+https://www.arcgis.com/home/item.html?id=e3aeb4e052bb49ebaffe0dc12306b9e4
+https://www.arcgis.com/home/item.html?id=11c47c6a17a84d93be10fed289723e22
+https://www.arcgis.com/home/item.html?id=001013af645f4a6e808f5697d2a81b1f
+https://www.arcgis.com/home/item.html?id=7f622fa4aa2b44ab960d52ec4b496ab6
+https://www.arcgis.com/home/item.html?id=7a8277d97d7f4e26be6f34f21e85f1a6
+
+USA Structures: Oak Ridge National Laboratory (ORNL) and Federal Emergency
+Management Agency (FEMA) Geospatial Response Office. Selected, reprojected,
+fitted to imagery, simplified and interpreted as 3D exterior models.
+https://creativecommons.org/licenses/by/4.0/
+https://www.arcgis.com/home/item.html?id=0ec8512ad21e4bb987d7e848d14e7e24
+
+State Park Trails: NYS Office of Parks, Recreation and Historic Preservation
+(OPRHP), via Open NY. Selected, reprojected and adapted to game surfaces.
+https://data.ny.gov/d/7gkb-pzs9
+https://data.ny.gov/download/77gx-ii52/application/pdf
+NYS OPRHP campground inset, March 2005 (historical numbering reference only):
+https://parks.ny.gov/documents/regions/KiteFlyingLocations.pdf#page=8
+
+NYS ITS Geospatial Services: 2023 Suffolk County orthophotography
+(observations), elevation services, and SAM street and address reference.
+NYS imagery and state map artwork are not used as game textures.
+https://gis.ny.gov/2023-orthoimagery
+
+U.S. Geological Survey: 3DEP elevation and LiDAR (NY_LongIsland_A24),
+National Transportation Dataset Trails and PAD-US 4.1, including NYS OPRHP
+contributions. Converted to local terrain, canopy, trails and roof profiles.
+https://www.usgs.gov/3d-elevation-program
+https://www.usgs.gov/national-digital-trails/seven-ways-access-or-view-usgs-trails-dataset
+https://www.arcgis.com/home/item.html?id=a516f406610b42d8a755c25665324201
+
+U.S. Fish and Wildlife Service National Wetlands Inventory. Derived water
+and vegetation masks; submerged terrain is modeled, not measured.
+https://www.fws.gov/program/national-wetlands-inventory/web-mapping-services
+
+USDA National Agriculture Imagery Program: surface and vegetation reference.
+ESA WorldCover: regional land cover.
+https://worldcover2021.esa.int/
+
+Selection, observations, classification and modifications by Judge Dean LLC.

@@ -1,0 +1,221 @@
+/* 27 East | Judge Dean LLC */
+@font-face {
+  font-family: Barlow;
+  src: url("type/barlow-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: Barlow;
+  src: url("type/barlow-semibold.woff2") format("woff2");
+  font-weight: 600 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("type/barlow-condensed-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("type/fraunces-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+:root {
+  --ink: #0a282b;
+  --deep: #061f25;
+  --pine: #164341;
+  --sea: #176866;
+  --mist: #b5d4cc;
+  --paper: #f9f6eb;
+  --ivory: #fff7df;
+  --sun: #ffbb55;
+  --rule: #bacbc2;
+  --display: "Barlow Condensed", Impact, sans-serif;
+  --title: Fraunces, Georgia, serif;
+  --gutter: max(6%, env(safe-area-inset-left), env(safe-area-inset-right));
+  --max: 1344px;
+  --nav-height: 74px;
+  color-scheme: light;
+  color: var(--ink);
+  background: var(--paper);
+  font: 500 100%/1.55 Barlow, system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 12px;
+}
+*, *::before, *::after { box-sizing: border-box; letter-spacing: 0; }
+body, h1, h2, h3, p, figure, fieldset, legend, ul, ol { margin: 0; padding: 0; }
+body { min-width: 280px; }
+img, video { max-width: 100%; height: auto; display: block; }
+button, select, input { margin: 0; font: inherit; color: inherit; cursor: pointer; }
+button, fieldset { background: transparent; border: 0; padding: 0; min-width: 0; }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: .07em; }
+a, summary, label, input, button, select { touch-action: manipulation; -webkit-tap-highlight-color: #ffbb5540; }
+a, button, summary { transition: background-color .2s, color .2s, border-color .2s, transform .2s; }
+a:focus-visible, button:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible {
+  outline: 3px solid #007672;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--ivory);
+}
+[hidden], html:not(.js) .requires-js { display: none !important; }
+.sr-only, .skip:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.skip:focus { position: fixed; z-index: 99; top: 10px; left: 10px; background: var(--ivory); color: var(--ink); padding: 12px; }
+.container { width: min(var(--max), 100% - 2 * var(--gutter)); margin-inline: auto; }
+.icon {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  vertical-align: middle;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+  pointer-events: none;
+}
+h1, h2, h3 { font-family: var(--title); line-height: 1.06; text-wrap: balance; }
+h1 { font-size: 4.5rem; }
+h2 { font-size: 3.8rem; }
+h3 { font-size: 1.55rem; }
+p { font-size: 1.18rem; line-height: 1.55; }
+.kicker, .brand, .cta, .beta-link, legend, figcaption, .platform {
+  font: 700 1.06rem/1.15 var(--display);
+  text-transform: uppercase;
+}
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  color: var(--sea);
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+.kicker .icon { width: 1.35rem; height: 1.35rem; }
+.cta, .beta-link, .brand, .round, nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  min-height: 44px;
+}
+.cta {
+  background: var(--sun);
+  color: var(--deep);
+  padding: .86rem 1.55rem;
+  gap: .7rem;
+  font-size: 1.3rem;
+  min-height: 56px;
+  border-radius: 4px;
+  box-shadow: 0 3px 0 #65361345;
+}
+.round {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border: 1px solid #c7e4df66;
+  border-radius: 50%;
+}
+button:is([aria-pressed="true"],[aria-expanded="true"]) .off,
+button:is([aria-pressed="false"],[aria-expanded="false"]) .on { display: none; }
+.mast, footer { color: var(--ivory); background: var(--ink); }
+.mast { position: relative; z-index: 5; }
+.nav-row, .foot-main, .fineprint {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+}
+.nav-row { min-height: var(--nav-height); }
+.brand { gap: .68rem; font-size: 1.34rem; white-space: nowrap; }
+.brand .icon { width: 2.15rem; height: 2.15rem; color: var(--sun); stroke-width: 2.3; }
+.game-logo img { width: 119px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 2.4rem; }
+nav a { font-weight: 600; font-size: 1.06rem; }
+nav a[aria-current="page"] { color: var(--sun); }
+.beta-link { gap: 6px; color: var(--sun); font-size: 1.14rem; }
+.beta-link .icon { width: 1.1rem; height: 1.1rem; stroke-width: 2.5; }
+footer { padding-block: 2.5rem max(2rem, env(safe-area-inset-bottom)); }
+footer nav { gap: .5rem 1.7rem; }
+footer nav a { font-size: 1rem; }
+.fineprint {
+  align-items: baseline;
+  margin-top: 1.65rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid #b2dace38;
+  font-size: .94rem;
+  color: var(--mist);
+}
+summary { cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+details:not([open]) .fold, details[open] .expand { display: none; }
+@media (hover:hover) {
+  nav a:hover, .brand:hover { color: var(--sun); }
+  .beta-link:hover { color: white; }
+  .cta:hover { background: #ffce75; transform: translateY(-2px); }
+  .round:hover { color: var(--sun); border-color: var(--sun); }
+  summary:hover { color: var(--sea); }
+}
+.cta:active { transform: translateY(1px); }
+@media (max-width: 1100px) {
+  :root { --gutter: max(5%, env(safe-area-inset-left), env(safe-area-inset-right)); --nav-height: 66px; }
+  nav { column-gap: 1.55rem; }
+  h1 { font-size: 3.8rem; }
+  h2 { font-size: 3rem; }
+  p { font-size: 1.1rem; }
+}
+@media (max-width: 849px) {
+  .nav-row { gap: 1rem; }
+  .brand { margin-right: auto; }
+  .js .menu-toggle { display: inline-flex; border-color: transparent; margin-right: -6px; }
+  .menu-toggle .icon { width: 24px; height: 24px; }
+  .js #nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    flex-direction: column;
+    background: var(--ink);
+    gap: 0;
+    padding: 0 var(--gutter) 1rem;
+    box-shadow: 0 20px 16px -18px #001a1abe;
+    max-height: calc(100svh - var(--nav-height));
+    overflow-y: auto;
+    flex-wrap: nowrap;
+  }
+  .js #nav:not(.expanded) { display: none; }
+  #nav a { width: 100%; justify-content: start; padding: .84rem 0; border-top: 1px solid #b2dace38; }
+  html:not(.js) .nav-row { flex-wrap: wrap; }
+  html:not(.js) .nav-row nav { order: 5; gap: 0; width: 100%; }
+  html:not(.js) #nav a { width: 50%; }
+  .foot-main { flex-wrap: wrap; }
+  .foot-main nav { order: 3; width: 100%; gap: .5rem 1.4rem; }
+  .fineprint { flex-direction: column; gap: .7rem; }
+}
+@media (max-width: 620px) {
+  :root { --nav-height: 62px; }
+  .nav-row { gap: .7rem; }
+  .brand { font-size: 1.12rem; gap: .45rem; }
+  .brand .icon { width: 1.65rem; height: 1.65rem; }
+  .beta-link { font-size: 1rem; gap: .15rem; }
+  .game-logo img { width: 101px; }
+  h1 { font-size: 2.7rem; }
+  h2 { font-size: 2.5rem; }
+  h3 { font-size: 1.4rem; }
+  p { font-size: 1.07rem; }
+  .cta { font-size: 1.15rem; min-height: 49px; padding: .78rem 1.28rem; }
+  .kicker { font-size: 1rem; margin-bottom: .74rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}

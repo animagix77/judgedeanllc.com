@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1921" height="819" viewBox="0 0 1921 819">
+  <!-- Tight registration above the rack and rod, feathered under the tires and spray. -->
+  <defs>
+    <filter id="foam" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <g fill="white">
+    <path d="M1058 511L1060 466Q1061 450 1106 447L1160 437L1180 419L1205 416L1296 350Q1322 342 1386 341L1444 341L1440 321Q1441 307 1455 306L1519 301L1650 299L1685 306Q1702 310 1702 340L1697 344L1727 399L1744 430L1754 540L1732 567L1614 612L1450 693L1224 650L1125 665L1040 591Z"/>
+    <path fill="none" stroke="white" stroke-width="5" d="M1809 125Q1796 137 1787 160Q1771 194 1757 240L1747 270L1739 300L1733 330L1727 360L1723 396"/>
+    <path d="M1722 355L1733 358L1736 370L1743 370L1743 383L1734 385L1731 403L1716 401Z"/>
+    <path filter="url(#foam)" d="M851 618Q955 565 1032 553L1135 477L1470 397L1699 448L1790 430L1815 409L1990 364V650L1774 670L1406 726L1101 691L841 719Z"/>
+  </g>
+</svg>

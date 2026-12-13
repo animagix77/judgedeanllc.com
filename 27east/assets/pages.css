@@ -1,0 +1,102 @@
+.doc-top {
+  position: relative;
+  isolation: isolate;
+  padding: 2.45rem 0 4.15rem;
+  color: var(--ivory);
+  background: var(--deep);
+}
+.doc-top::before, .doc-top::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+}
+.doc-top::before {
+  background: url("art/sea.webp") 65% 2% / cover no-repeat;
+}
+.doc-top::after {
+  background-color: #041f29e8;
+  -webkit-mask-image: linear-gradient(to right, black 0%, #000d 39%, #0001 74%);
+  mask-image: linear-gradient(to right, black 0%, #000d 39%, #0001 74%);
+}
+.back, .text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  min-height: 44px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.back { color: var(--sun); font: 700 1.15rem var(--display); text-transform: uppercase; margin-bottom: 1.2rem; }
+.text-link { color: var(--sea); font-size: 1.05rem; }
+.back:hover, .text-link:hover { text-decoration: underline; }
+.doc-top p { margin-top: 1rem; max-width: min(35rem, 54%); font-weight: 600; }
+.doc-grid {
+  display: grid;
+  grid-template-columns: minmax(14rem, 1fr) minmax(0, 2.3fr);
+  align-items: start;
+  gap: 10%;
+  max-width: 1152px;
+  padding-block: 4.8rem 6.2rem;
+}
+.contact {
+  position: sticky;
+  top: 2.1rem;
+  border-top: 4px solid var(--sea);
+  padding-top: 1.45rem;
+}
+.contact h2 { font-size: 1.55rem; }
+.contact .email {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--sea);
+  font-size: 1.14rem;
+  margin-top: .7rem;
+  overflow-wrap: anywhere;
+}
+.contact p:not(.kicker) { margin-block: 1rem; font-size: 1.02rem; color: #385654; }
+article h2 { font-size: 2.24rem; margin-bottom: 1.34rem; }
+article section + section { margin-top: 2.6rem; border-top: 1px solid var(--rule); padding-top: 2.6rem; }
+article p, article li { color: #284344; font-size: 1.15rem; line-height: 1.65; margin-top: 1rem; }
+article ol { padding-left: 1.35rem; margin-block: 1.1rem; }
+article li { margin-top: .55rem; padding-left: .34rem; }
+article a { color: var(--sea); font-weight: 600; }
+article a:hover, .contact a:hover { color: var(--ink); }
+article li::marker { color: var(--sea); font-weight: 700; }
+article strong { color: var(--ink); font-weight: 600; }
+.faq details { border-bottom: 1px solid var(--rule); }
+.faq summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .95rem;
+  padding: 1.23rem 0;
+  font-size: 1.22rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.faq p { margin: -.18rem 0 1.55rem; font-size: 1.09rem; }
+.faq details[open] summary { color: var(--sea); }
+@media (max-width: 900px) {
+  .doc-grid { gap: 6%; }
+  .doc-top { padding-block: 1.5rem 3rem; }
+  .doc-top::after { background: #041f29b3; -webkit-mask-image: none; mask-image:none; }
+}
+@media (max-width: 760px), (max-height: 560px) {
+  .doc-grid { max-width: 650px; grid-template-columns: 1fr; gap: 2rem; padding-block: 2.45rem 3.5rem; }
+  .doc-top .container { max-width: 650px; }
+  .doc-top p { max-width: 30rem; }
+  .contact { position: static; }
+  .contact p:not(.kicker) { margin-block: .8rem; }
+  .contact h2 { font-size: 1.5rem; }
+  article h2 { font-size: 1.9rem; }
+  article p, article li { font-size: 1.09rem; }
+  .faq summary { font-size: 1.13rem; }
+  .back { margin-bottom: .8rem; }
+}
+@media (max-width: 520px) {
+  .doc-top { padding-block: 1.15rem 2.25rem; }
+  .doc-top::before { background-position: 80% 0; }
+  .doc-top p { margin-top: .83rem; }
+  .faq p { font-size: 1.03rem; }
+}

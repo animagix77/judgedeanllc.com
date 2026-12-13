@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a282b">
+  <title>27 East | Off-road driving &amp; surf fishing in Montauk</title>
+  <meta name="description" content="Drive the Montauk coast, kit out your 4x4 and chase the fall run with friends. A surf fishing game for iPhone and iPad from Judge Dean LLC.">
+  <link rel="canonical" href="https://judgedeanllc.com/27east/">
+  <link rel="icon" type="image/png" href="/27east/assets/art/app-icon.png">
+  <link rel="apple-touch-icon" href="/27east/assets/art/app-icon.png">
+  <meta property="og:title" content="27 East | Off-road driving &amp; surf fishing in Montauk">
+  <meta property="og:description" content="Drive the Montauk coast, kit out your 4x4 and chase the fall run with friends. A surf fishing game for iPhone and iPad from Judge Dean LLC.">
+  <meta property="og:url" content="https://judgedeanllc.com/27east/">
+  <meta property="og:site_name" content="27 East">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://judgedeanllc.com/27east/assets/art/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A green pickup kicking up spray beneath Montauk Point Lighthouse at sunset.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/27east/assets/type/barlow-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/27east/assets/type/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/27east/assets/site.css">
+  <script src="/27east/assets/nav.js" defer></script>
+  <link rel="stylesheet" href="/27east/assets/landing.css">
+  <script src="/27east/assets/coast.js" defer></script>
+  <script src="/27east/assets/depth.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="container nav-row">
+      <a class="brand" href="/" aria-label="Judge Dean LLC home"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#waves"></use></svg> Judge Dean LLC</a>
+      <nav id="nav" aria-label="Main">
+        <a href="/27east/#game">The game</a>
+        <a href="/27east/#garage">Garage</a>
+        <a href="/27east/#map">Coast map</a>
+        <a href="/27east/support/">Support</a>
+      </nav>
+      <a class="beta-link" href="/27east/support/#testflight">Beta info <svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#arrow-up-right"></use></svg></a>
+      <button class="menu-toggle round" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu" hidden>
+        <svg class="icon off" aria-hidden="true"><use href="/27east/assets/icons.svg#menu"></use></svg><svg class="icon on" aria-hidden="true"><use href="/27east/assets/icons.svg#x"></use></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div id="scene" aria-hidden="true">
+        <div class="artwork">
+          <picture>
+            <source media="(max-width: 759px) and (max-aspect-ratio: 2/3), (max-width: 440px) and (orientation: portrait)" srcset="assets/art/point-tall.webp">
+            <img id="cover" src="assets/art/point.webp" width="1921" height="819" alt="" fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+      <div class="container hero-body">
+        <p class="kicker"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#map-pin"></use></svg> Montauk, New York</p>
+        <h1 id="title"><img src="/27east/assets/art/27east.png" alt="27 East" width="512" height="127"></h1>
+        <p class="tagline">Off-road driving and surf fishing on the<br class="wide"> East End of Long Island.</p>
+        <a class="cta watch" href="assets/media/27east.mp4" aria-haspopup="dialog">
+          <svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#play"></use></svg> Watch trailer <span>0:40</span>
+        </a>
+      </div>
+      <div class="container scene-bar">
+        <a class="platform" href="support/#testflight"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#smartphone"></use></svg> iPhone &amp; iPad <span>Private beta</span></a>
+        <div class="transport" hidden>
+          <button id="audio" class="round" aria-label="Ocean sound" aria-pressed="false" title="Turn on ocean sound">
+            <svg class="icon off" aria-hidden="true"><use href="/27east/assets/icons.svg#volume-x"></use></svg><svg class="icon on" aria-hidden="true"><use href="/27east/assets/icons.svg#volume-2"></use></svg>
+          </button>
+          <button id="motion" class="round" aria-label="Scene motion" aria-pressed="false" title="Enable scene motion" hidden>
+            <svg class="icon off" aria-hidden="true"><use href="/27east/assets/icons.svg#play"></use></svg><svg class="icon on" aria-hidden="true"><use href="/27east/assets/icons.svg#pause"></use></svg>
+          </button>
+        </div>
+      </div>
+      <audio id="surf" preload="none" loop src="assets/media/surf.m4a"></audio>
+      <p id="sound-status" class="sr-only" role="status"></p>
+    </section>
+    <section class="game section" id="game" aria-labelledby="game-title">
+      <div class="container split">
+        <div class="game-copy">
+          <p class="kicker"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#waves"></use></svg> The game</p>
+          <h2 id="game-title">One more cast.</h2>
+          <p class="lede">You were headed home. Then you saw the gulls diving just past the break.</p>
+          <div class="stories">
+            <details name="story" open>
+              <summary><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#truck"></use></svg> Take the long way <svg class="icon expand" aria-hidden="true"><use href="/27east/assets/icons.svg#plus"></use></svg><svg class="icon fold" aria-hidden="true"><use href="/27east/assets/icons.svg#minus"></use></svg></summary>
+              <p>Air down, slip into 4&times;4 and follow the tide line. Carve ruts in soft sand and cut a wake through the shallows on your way to the next fishing spot.</p>
+            </details>
+            <details name="story">
+              <summary><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#fishing-hook"></use></svg> Chase the fall run <svg class="icon expand" aria-hidden="true"><use href="/27east/assets/icons.svg#plus"></use></svg><svg class="icon fold" aria-hidden="true"><use href="/27east/assets/icons.svg#minus"></use></svg></summary>
+              <p>A flash of baitfish can mean stripers, bluefish or false albacore. Cast past the frenzy. Set the hook, let the fish run and reel when the line eases.</p>
+            </details>
+            <details name="story">
+              <summary><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#users-round"></use></svg> Bring your crew <svg class="icon expand" aria-hidden="true"><use href="/27east/assets/icons.svg#plus"></use></svg><svg class="icon fold" aria-hidden="true"><use href="/27east/assets/icons.svg#minus"></use></svg></summary>
+              <p>Go solo or meet up with three friends on the same Wi-Fi. Mark a blitz for the crew and park up together for the last bite of the evening.</p>
+            </details>
+          </div>
+        </div>
+        <figure class="reel">
+          <img src="assets/media/water.webp" alt="A green pickup cutting a foamy wake through turquoise shallows." width="1600" height="900" decoding="async">
+          <figcaption><span>In-game footage</span> <span class="frame-number">01 / 03</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="garage" class="garage section" aria-labelledby="garage-title">
+      <div class="container garage-layout">
+        <div class="garage-intro">
+          <p class="kicker"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#truck"></use></svg> The garage</p>
+          <h2 id="garage-title">Pack your rig.</h2>
+          <p>Just the rods or the whole setup? Try a loadout from the game.</p>
+        </div>
+        <figure class="showroom">
+          <img id="vehicle" width="881" height="811" loading="lazy" src="assets/garage/pickup-night-open.webp" alt="Forest green pickup with the tent and awning open, two chairs and surf rods.">
+          <figcaption class="sr-only" id="preview-status" role="status"></figcaption>
+        </figure>
+        <form id="kit" class="requires-js">
+          <fieldset>
+            <legend>Vehicle</legend>
+            <div class="models">
+              <label><input type="radio" name="rig" value="pickup" checked><span><i aria-hidden="true"></i>Pickup</span></label>
+              <label><input type="radio" name="rig" value="suv"><span><i aria-hidden="true"></i>Coastal SUV</span></label>
+              <label><input type="radio" name="rig" value="trail"><span><i aria-hidden="true"></i>Trail 4&times;4</span></label>
+              <label><input type="radio" name="rig" value="wagon"><span><i aria-hidden="true"></i>Expedition wagon</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Gear</legend>
+            <div class="presets">
+              <label><input type="radio" name="gear" value="surf"><span>Surf run</span></label>
+              <label><input type="radio" name="gear" value="day"><span>Day camp</span></label>
+              <label><input type="radio" name="gear" value="night" checked><span>Overnight</span></label>
+            </div>
+          </fieldset>
+          <label class="show-setup">Gear deployed<input type="checkbox" name="open" role="switch" checked></label>
+          <p id="equipment">Surf rods, two chairs, awning and rooftop tent</p>
+        </form>
+      </div>
+    </section>
+    <section id="map" class="chart section" aria-labelledby="map-title">
+      <div class="container split">
+        <div class="chart-intro">
+          <p class="kicker"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#compass"></use></svg> Coast map</p>
+          <h2 id="map-title">Out east.</h2>
+          <p>A stretch of Long Island shaped from real maps and elevation data. Drive between ten stops or jump straight to the water.</p>
+        </div>
+        <figure class="atlas">
+          <div class="chart-image">
+            <img src="assets/art/atlas.webp" width="1600" height="800" loading="lazy" decoding="async" alt="In-game map of the Montauk coastline from Napeague Harbor in the west to Montauk Point in the east.">
+            <div class="pins requires-js" role="group" aria-label="Travel stops">
+              <button type="button" aria-pressed="false" aria-label="1. Napeague Harbor" title="Napeague Harbor" data-site="harbor" style="left:10.3%; top:87.99%"><span>1</span></button>
+              <button type="button" aria-pressed="false" aria-label="2. Hither Hills" title="Hither Hills" data-site="hither" style="left:16.54%; top:97.21%"><span>2</span></button>
+              <button type="button" aria-pressed="false" aria-label="3. Fresh Pond Landing" title="Fresh Pond Landing" data-site="pond" style="left:17.92%; top:76.74%"><span>3</span></button>
+              <button type="button" aria-pressed="false" aria-label="4. Campground" title="Campground" data-site="gate" style="left:22.86%; top:90.21%"><span>4</span></button>
+              <button type="button" aria-pressed="false" aria-label="5. Fort Pond Bay" title="Fort Pond Bay" data-site="bay" style="left:37.82%; top:54.49%"><span>5</span></button>
+              <button type="button" aria-pressed="false" aria-label="6. Kirk Park" title="Kirk Park" data-site="kirk" style="left:51%; top:66.39%"><span>6</span></button>
+              <button type="button" aria-pressed="false" aria-label="7. Ditch Plains" title="Ditch Plains" data-site="ditch" style="left:66.21%; top:56.94%"><span>7</span></button>
+              <button type="button" aria-pressed="false" aria-label="8. Gin Beach" title="Gin Beach" data-site="gin" style="left:58.9%; top:16.01%"><span>8</span></button>
+              <button type="button" aria-pressed="false" aria-label="9. Shagwong" title="Shagwong" data-site="shag" style="left:64.07%; top:13.35%"><span>9</span></button>
+              <button type="button" aria-pressed="true" aria-label="10. Montauk Point" title="Montauk Point" data-site="point" style="left:91.15%; top:18.21%"><span>10</span></button>
+            </div>
+          </div>
+          <figcaption>Game map &middot; &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> &amp; <a href="assets/notices/Montauk-Maps.txt">other sources</a></figcaption>
+        </figure>
+        <div class="location">
+          <label class="sr-only" for="stops">Travel stops</label>
+          <div class="select-wrap">
+            <select id="stops">
+              <option value="harbor">1. Napeague Harbor</option>
+              <option value="hither">2. Hither Hills</option>
+              <option value="pond">3. Fresh Pond Landing</option>
+              <option value="gate">4. Campground</option>
+              <option value="bay">5. Fort Pond Bay</option>
+              <option value="kirk">6. Kirk Park</option>
+              <option value="ditch">7. Ditch Plains</option>
+              <option value="gin">8. Gin Beach</option>
+              <option value="shag">9. Shagwong</option>
+              <option value="point" selected>10. Montauk Point</option>
+            </select>
+            <svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#chevron-down"></use></svg>
+          </div>
+          <div id="spot" aria-live="polite">
+            <div id="harbor" hidden>
+              <h3>Harbor Road</h3>
+              <p>Start on sheltered water. Look for darker channels where shallow sand drops away, then work the edge with a slow retrieve.</p>
+            </div>
+            <div id="hither" hidden>
+              <h3>Atlantic ramp</h3>
+              <p>Take the sandy approach from the campground. Cast along the trough between the first two lines of breaking waves.</p>
+            </div>
+            <div id="pond" hidden>
+              <h3>Old Tar Road</h3>
+              <p>Take the inland detour toward the pond. Slow down on the uneven track, then check the bite report before picking your next stretch of water.</p>
+            </div>
+            <div id="gate" hidden>
+              <h3>Hither Hills gate</h3>
+              <p>Meet by the entrance and unload the chairs. When the light turns gold, pack up and follow the crew down to the Atlantic ramp.</p>
+            </div>
+            <div id="bay" hidden>
+              <h3>Navy Road</h3>
+              <p>Trade the open surf for the bay. Watch how the tide changes the bite here, then compare your catches in Field notes.</p>
+            </div>
+            <div id="kirk" hidden>
+              <h3>South Emerson</h3>
+              <p>Roll through town to the beach. Pick a stretch of sand away from the crowd and work the deeper water just beyond the wash.</p>
+            </div>
+            <div id="ditch" hidden>
+              <h3>West lot</h3>
+              <p>Follow the road past the pond and through the dunes. Park by the surf and watch for gulls tracking a moving school.</p>
+            </div>
+            <div id="gin" hidden>
+              <h3>East Lake Drive</h3>
+              <p>Head to the north side of the map. Work the edges of the channel, then move along the beach if the school slides out of casting range.</p>
+            </div>
+            <div id="shag" hidden>
+              <h3>Outer beach</h3>
+              <p>Air down before the softer sand. Watch the surface for fleeing bait and mark a blitz so the other rigs can follow.</p>
+            </div>
+            <div id="point">
+              <h3>False Point shore</h3>
+              <p>The lighthouse marks the eastern end of the drive. Fish the rocky edges on a moving tide, even when the surface looks quiet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pilot" aria-labelledby="beta-title">
+      <div class="container">
+        <div>
+          <p class="kicker"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#smartphone"></use></svg> iPhone &amp; iPad</p>
+          <h2 id="beta-title">In private beta.</h2>
+          <p>27 East is in testing through Apple TestFlight. An invitation is required.</p>
+        </div>
+        <a class="cta" href="support/#testflight">Playtest guide <svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#arrow-right"></use></svg></a>
+      </div>
+    </section>
+  </main>
+  <dialog id="cinema" aria-labelledby="film-title">
+    <div class="film-header">
+      <h2 id="film-title">27 East <span>/ Gameplay trailer</span></h2>
+      <button type="button" class="round" aria-label="Close trailer" title="Close trailer" autofocus><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#x"></use></svg></button>
+    </div>
+    <video preload="none" controls playsinline width="1280" height="720" src="assets/media/27east.mp4" aria-label="27 East gameplay trailer" aria-describedby="film-text">
+      <track kind="captions" label="English" srclang="en" src="assets/media/27east.vtt">
+      <a href="assets/media/27east.mp4">Open trailer</a>
+    </video>
+    <p id="film-text" class="sr-only">At sunset a pickup drives from the Montauk lighthouse into the shallows. A dog follows an angler into the surf. The angler casts, lands a fish and returns to the truck.</p>
+    <a class="film-backup" href="assets/media/27east.mp4" hidden>Open the video directly</a>
+  </dialog>
+  <footer>
+    <div class="container foot-main">
+      <a class="game-logo" href="/27east/" aria-label="27 East home"><img src="/27east/assets/art/27east.png" alt="27 East" width="512" height="127"></a>
+      <nav aria-label="Footer">
+        <a href="/27east/support/">Support</a>
+        <a href="/27east/privacy/">Privacy policy</a>
+        <a href="/27east/assets/notices/Montauk-Maps.txt">Map credits</a>
+        <a href="/">Judge Dean LLC</a>
+      </nav>
+      <a class="round" href="#top" aria-label="Back to top" title="Back to top"><svg class="icon" aria-hidden="true"><use href="/27east/assets/icons.svg#arrow-up"></use></svg></a>
+    </div>
+    <div class="container fineprint">
+      <span>&copy; 2026 Judge Dean LLC</span>
+      <span>27 East is a game, not a guide to beach access or fishing regulations.</span>
+    </div>
+  </footer>
+</body>
+</html>
