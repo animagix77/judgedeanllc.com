@@ -63,7 +63,9 @@
 .trees {
   --matte: radial-gradient(ellipse 38% 31% at 0% 11%, black 86%, transparent),
            radial-gradient(ellipse 20% 10% at 10% 32%, black 86%, transparent),
-           radial-gradient(ellipse 45% 52% at 0% 93%, black 78%, transparent),
+           radial-gradient(ellipse 16% 29% at -1% 43%, black 88%, transparent),
+           radial-gradient(ellipse 22% 20% at 9% 60%, black 83%, transparent),
+           radial-gradient(ellipse 44% 45% at 0% 88%, black 82%, transparent),
            radial-gradient(ellipse 24% 17% at 102% 101%, black 75%, transparent);
 }
 .plane:not(.sky) { -webkit-mask-image: var(--matte); mask-image: var(--matte); }
